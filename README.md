@@ -1,0 +1,2 @@
+# Pengatur-uang
+ksknsndh
